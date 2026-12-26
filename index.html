@@ -359,7 +359,7 @@
             {
                 id: 3, type: 'single',
                 text: '您正在設定關聯式資料庫中某個資料表的結構。對於下列每一項敘述，若正確請選○，錯誤請選×：①資料表中欄位的初始值都必須是唯一的。②資料表中的每個資料列都必須是唯一的。③資料表中的每個資料行名稱都必須是唯一的。請問正確順序為何？',
-                options: { A: '○、○、○', B: '○、×、○', C: '×、○、○', D: '×、×、×' },
+                options: { A: '○、○、×', B: '○、×、○', C: '×、○、○', D: '×、×、○' },
                 answer: ['C'],
                 explanation: '①欄位的值可以重複（除非設為 UNIQUE 或主鍵）；②透過主索引鍵保證每個資料列唯一；③同一資料表內的資料行（欄位）名稱必須唯一。'
             },
@@ -453,7 +453,7 @@
             {
                 id: 15, type: 'single',
                 text: '對於下列每一項敘述，若正確為○、錯誤為×：①也可以使用預存程序來刪除資料。②函數必須具有傳回值。③預存程序必須具有傳回值。請問正確順序為何？',
-                options: { A: '×、○、○', B: '○、×、○', C: '○、○、○', D: '○、○、×' },
+                options: { A: '×、○、○', B: '○、×、○', C: '×、×、○', D: '○、○、×' },
                 answer: ['D'],
                 explanation: '①預存程序可以執行 INSERT/UPDATE/DELETE；②函數必須有傳回值；③預存程序不強制要有傳回值。'
             },
@@ -752,7 +752,7 @@
             },
             {
                 id: 50, type: 'single',
-                text: 'Flight 資料表包含 ID、FlightNumber、OriginAirport、DestinationAirport、DepartureTime、ArrivalTime。您需要顯示所有飛往洛杉磯機場(LGA)且依最新抵達時間排序的航班。程式片段應如何排列？',
+                text: 'Flight 資料表包含 ID、FlightNumber、OriginAirport、DestinationAirport、DepartureTime、ArrivalTime。您需要顯示所有飛往洛杉磯機場(LGA)且依最新抵達時間排序的航班。程式片段應如何排列？（註：原題庫截圖未顯示程式碼片段內容，可依排列順序核對）',
                 options: { A: 'B、B、B、B', B: 'A、A、A、A', C: 'A、A、B、B', D: 'B、B、A、A' },
                 answer: ['B'],
                 explanation: '依據題庫標準解答順序為 B (A、A、A、A)。'
@@ -809,14 +809,14 @@
             },
             {
                 id: 56, type: 'single',
-                text: 'Customers 資料表含 FirstName、LastName、PhoneNumber、Extension。您需要建立結果集，傳回包含 LastName、PhoneNumber 及 Extension，並依 LastName 排序。程式片段應如何排列？',
+                text: 'Customers 資料表含 FirstName、LastName、PhoneNumber、Extension。您需要建立結果集，傳回包含 LastName、PhoneNumber 及 Extension，並依 LastName 排序。程式片段應如何排列？（註：原題庫截圖未顯示程式碼片段內容，可依排列順序核對）',
                 options: { A: 'A、B、D', B: 'D、C、C', C: 'D、C、D', D: 'A、C、D' },
                 answer: ['D'],
                 explanation: '依據題庫標準解答順序為 D (A、C、D)。'
             },
             {
                 id: 57, type: 'single',
-                text: 'Building 資料表含 BuildingID、Address、InspectorID、InspectionDate。您需要顯示最近 10 棟大樓地址，InspectionDate 欄位允許 NULL。程式片段應如何排列？',
+                text: 'Building 資料表含 BuildingID、Address、InspectorID、InspectionDate。您需要顯示最近 10 棟大樓地址，InspectionDate 欄位允許 NULL。程式片段應如何排列？（註：原題庫截圖未顯示程式碼片段內容，可依排列順序核對）',
                 options: { A: 'A、C、F', B: 'A、D、E', C: 'B、D、E', D: 'G、B、E' },
                 answer: ['D'],
                 explanation: '依據題庫標準解答順序為 D (G、B、E)。'
@@ -882,8 +882,8 @@
                 id: 64, type: 'single',
                 text: '您正在設定關聯式資料庫中某個資料表的結構。某個資料表有一個邏輯索引，請選取正確的選項以完成敘述：①邏輯索引可提升以下查詢的效能：A 傳回大型結果集、B 傳回許多資料行、C 不用 ORDER BY 或 GROUP BY。②邏輯索引可提升以下資料行查詢的效能：A 唯一值、B 高度存取、C 並非唯一或包含許多共同值。',
                 options: { A: 'A、A', B: 'B、B', C: 'C、A', D: 'C、C' },
-                answer: ['A'],
-                explanation: '依據題庫標準答案為 A (A、A)。'
+                answer: ['B'],
+                explanation: '依據題庫原圖確認正確答案為 B（B、B）：① 傳回許多資料行、② 高度存取。'
             },
             {
                 id: 65, type: 'single',
@@ -921,9 +921,9 @@
             {
                 id: 69, type: 'single',
                 text: '對於下列每一項敘述，若正確為○、錯誤為×：①完整資料庫備份就是整個資料庫中所有資料的複本。②交易記錄備份會備份資料庫中的所有資料。③差異備份只會備份上次完整備份之後變更的資料。④標準磁碟機器會利用還原循環處理受損的資料庫。請問正確順序為何？',
-                options: { A: '○、○、○、○', B: '○、×、×、×', C: '×、○、○、×', D: '○、×、○、×' },
+                options: { A: '○、×、○、○', B: '○、×、×、○', C: '×、○、○、×', D: '○、○、×、×' },
                 answer: ['A'],
-                explanation: '依據此份 ITS 測驗題庫標準解答，正確選項為 A (○、○、○、○)。'
+                explanation: '依據此份 ITS 測驗題庫標準解答，正確選項為 A (○、×、○、○)。'
             }
         ];
 
